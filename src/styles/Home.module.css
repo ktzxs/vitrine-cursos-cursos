@@ -1,0 +1,11 @@
+.page {
+  background-color: #000000;
+  min-height: 100vh;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 50px 80px;
+}
